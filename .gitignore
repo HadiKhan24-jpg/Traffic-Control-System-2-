@@ -1,0 +1,21 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+
+# Build & Dist
+build/
+dist/
+bin/
+.buildozer/
+
+# Large binaries (Judges should build these locally or use releases)
+*.exe
+*.apk
+
+# Environment
+.env
+.venv
+venv/
+env/
